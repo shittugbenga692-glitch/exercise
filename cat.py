@@ -1,1 +1,6 @@
-#Function
+#Functio
+
+
+This = input('name')
+
+
